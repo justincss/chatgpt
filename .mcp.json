@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tradingview": {
+      "command": "node",
+      "args": ["/home/user/chatgpt/tradingview-mcp/index.js"],
+      "env": {
+        "CDP_HOST": "127.0.0.1",
+        "CDP_PORT": "9222"
+      }
+    }
+  }
+}
